@@ -1,0 +1,9 @@
+{
+  "name": "pocketbase",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "./pocketbase serve",
+    "start": "./pocketbase serve"
+  }
+}
