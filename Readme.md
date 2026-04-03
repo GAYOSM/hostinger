@@ -71,6 +71,10 @@ This is a monorepo containing three main applications:
    # Or install globally and ensure it's in your PATH
    ```
 
+   or download and load by running the command in terminal:
+
+   cd pocketbase && curl -L -o pocketbase.zip "https://github.com/pocketbase/pocketbase/releases/download/v0.36.8/pocketbase_0.36.8_darwin_amd64.zip" && unzip pocketbase.zip && chmod +x pocketbase
+
 4. Set up environment variables:
    - Copy `.env.example` to `.env` in `app/api/` (if exists)
    - Configure Twilio credentials, PocketBase URL, and other settings
